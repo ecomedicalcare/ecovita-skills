@@ -30,6 +30,13 @@ sincronizador de ECC borra de `plugins/ecovita/` todo lo que no está en `skills
 - `SKILL.md` lleva al principio un bloque **Ecovita** con las reglas del CRM (mandan las del repo y el kit, modo Operate,
   cómo se usa al migrar y al revisar lo ya migrado). Al actualizar desde el original, conservar ese bloque.
 
+## Anti-slop (`plugins/antislop/`)
+
+Pedido de Carlos (5-dic-2026): [anti-slop](https://github.com/miqdadbadjuber/anti-slop),
+[unslop-ui](https://github.com/felipebasurto/unslop-ui) y [stop-slop](https://github.com/hardikpandya/stop-slop) (MIT),
+solo textos, como criterio de la migración a Tailwind + shadcn (`Ecovita-crm/docs/plan-css-propio.md`, R11–R14). Plugin
+`ecovita-antislop`. Detalle, versiones y qué no se copió en `plugins/antislop/NOTICE.md`.
+
 ## Frontend Stack (`plugins/frontend/`)
 
 Pedido de Carlos (19-nov-2026): las skills de diseño frontend de
