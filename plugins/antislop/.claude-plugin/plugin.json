@@ -1,0 +1,5 @@
+{
+  "name": "ecovita-antislop",
+  "description": "Criterio anti-slop para Ecognia: antislop (MIT, sin antislop-pixel ni scripts), unslop-ui (MIT) y stop-slop (MIT). Revisa que las pantallas, los textos y el código no se vean hechos por IA. Mandan las reglas de Ecovita-crm y el plan de Tailwind + shadcn. Solo textos.",
+  "version": "1.0.0"
+}
