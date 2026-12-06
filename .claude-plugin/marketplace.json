@@ -31,6 +31,11 @@
       "name": "ecovita-seguridad",
       "source": "./plugins/seguridad",
       "description": "Seguridad y revisión de código: Anthropic-Cybersecurity-Skills (selección), guías de Strix, code-review-skill y revisiones de gstack (cso, review, design-review, plan-design-review, qa-only). Solo textos."
+    },
+    {
+      "name": "ecovita-antislop",
+      "source": "./plugins/antislop",
+      "description": "Criterio anti-slop (antislop, unslop-ui y stop-slop, MIT) para que Ecognia no se vea hecho por IA: pantallas, textos y código. Solo textos."
     }
   ]
 }
